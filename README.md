@@ -2,6 +2,8 @@
 
 A self-built, hands-on SIEM lab using [Wazuh](https://wazuh.com/) to demonstrate practical security monitoring, detection engineering, and incident response — built while studying for entry-level cybersecurity roles alongside a Check Point CCSA R82 certification.
 
+**Companion project:** [aws-cloud-security-lab](https://github.com/bharathg2004/aws-cloud-security-lab) feeds AWS CloudTrail logs into this same Wazuh manager, unifying on-prem and cloud detection in one SIEM.
+
 **All testing in this repo was performed against infrastructure I own (my own laptop and virtual machines) that I was explicitly authorized to test. No external systems were accessed or scanned.**
 
 ## What this demonstrates
